@@ -1,0 +1,7 @@
+.vscode/
+classes/
+dex/
+*.jar
+*.class
+*.dex
+*.zip

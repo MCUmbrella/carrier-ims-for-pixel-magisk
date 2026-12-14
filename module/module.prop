@@ -1,0 +1,6 @@
+id=carrier_ims_for_pixel
+name=Carrier IMS for Pixel (Root)
+version=v1.0.0
+versionCode=1
+author=carrier-ims-for-pixel contributors
+description=Root-based carrier-ims-for-pixel
